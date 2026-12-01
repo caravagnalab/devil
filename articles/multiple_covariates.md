@@ -532,13 +532,13 @@ differential expression analysis while accounting for overdispersion.
 ``` r
 
 sessionInfo()
-#> R version 4.6.1 (2026-06-24)
+#> R version 4.6.2 (2026-10-29)
 #> Platform: x86_64-pc-linux-gnu
-#> Running under: Ubuntu 24.04.4 LTS
+#> Running under: Ubuntu 26.04.1 LTS
 #> 
 #> Matrix products: default
 #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 #> 
 #> locale:
 #>  [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
@@ -556,67 +556,67 @@ sessionInfo()
 #> other attached packages:
 #>  [1] ensembldb_2.36.1            AnnotationFilter_1.36.0    
 #>  [3] GenomicFeatures_1.64.0      AnnotationDbi_1.74.0       
-#>  [5] tidyr_1.3.2                 ggplot2_4.0.3              
-#>  [7] dplyr_1.2.1                 Matrix_1.7-5               
+#>  [5] tidyr_1.3.2                 ggplot2_4.0.4              
+#>  [7] dplyr_1.2.1                 Matrix_1.7-6               
 #>  [9] scRNAseq_2.26.0             SingleCellExperiment_1.34.0
 #> [11] SummarizedExperiment_1.42.0 Biobase_2.72.0             
 #> [13] GenomicRanges_1.64.0        Seqinfo_1.2.0              
-#> [15] IRanges_2.46.0              S4Vectors_0.50.1           
+#> [15] IRanges_2.46.0              S4Vectors_0.50.3           
 #> [17] BiocGenerics_0.58.1         generics_0.1.4             
 #> [19] MatrixGenerics_1.24.0       matrixStats_1.5.0          
 #> [21] devil_0.99.0               
 #> 
 #> loaded via a namespace (and not attached):
-#>   [1] DBI_1.3.0                 bitops_1.0-9             
-#>   [3] httr2_1.2.3               rlang_1.2.0              
-#>   [5] magrittr_2.0.5            otel_0.2.0               
-#>   [7] gypsum_1.8.0              compiler_4.6.1           
-#>   [9] RSQLite_3.53.3            DelayedMatrixStats_1.34.0
-#>  [11] png_0.1-9                 systemfonts_1.3.2        
+#>   [1] DBI_1.4.0                 bitops_1.1-0             
+#>   [3] httr2_1.3.0               rlang_1.3.0              
+#>   [5] magrittr_2.0.5            otel_0.3.0               
+#>   [7] gypsum_1.8.0              compiler_4.6.2           
+#>   [9] RSQLite_3.54.1            DelayedMatrixStats_1.34.0
+#>  [11] png_0.1-9                 systemfonts_1.3.4        
 #>  [13] vctrs_0.7.3               ProtGenerics_1.44.0      
 #>  [15] pkgconfig_2.0.3           crayon_1.5.3             
 #>  [17] fastmap_1.2.0             dbplyr_2.6.0             
 #>  [19] XVector_0.52.0            labeling_0.4.3           
 #>  [21] utf8_1.2.6                Rsamtools_2.28.0         
-#>  [23] rmarkdown_2.31            UCSC.utils_1.8.0         
+#>  [23] rmarkdown_2.32            UCSC.utils_1.8.0         
 #>  [25] ragg_1.5.2                purrr_1.2.2              
-#>  [27] bit_4.6.0                 xfun_0.59                
-#>  [29] cachem_1.1.0              cigarillo_1.2.0          
+#>  [27] bit_4.6.0                 xfun_0.63                
+#>  [29] cachem_1.1.0              cigarillo_1.2.1          
 #>  [31] GenomeInfoDb_1.48.0       jsonlite_2.0.0           
-#>  [33] blob_1.3.0                rhdf5filters_1.24.0      
+#>  [33] blob_1.3.0                rhdf5filters_1.24.1      
 #>  [35] DelayedArray_0.38.2       Rhdf5lib_2.0.0           
-#>  [37] BiocParallel_1.46.0       parallel_4.6.1           
+#>  [37] BiocParallel_1.46.0       parallel_4.6.2           
 #>  [39] R6_2.6.1                  RColorBrewer_1.1-3       
-#>  [41] bslib_0.11.0              rtracklayer_1.72.0       
-#>  [43] jquerylib_0.1.4           Rcpp_1.1.1-1.1           
-#>  [45] knitr_1.51                tidyselect_1.2.1         
+#>  [41] bslib_0.12.0              rtracklayer_1.72.0       
+#>  [43] jquerylib_0.1.4           Rcpp_1.1.2               
+#>  [45] knitr_1.52                tidyselect_1.2.1         
 #>  [47] abind_1.4-8               yaml_2.3.12              
-#>  [49] codetools_0.2-20          curl_7.1.0               
-#>  [51] lattice_0.22-9            alabaster.sce_1.12.0     
+#>  [49] codetools_0.2-20          curl_8.2.0               
+#>  [51] lattice_0.23-1            alabaster.sce_1.12.0     
 #>  [53] tibble_3.3.1              withr_3.0.3              
-#>  [55] S7_0.2.2                  KEGGREST_1.52.2          
+#>  [55] S7_1.0.0                  KEGGREST_1.52.2          
 #>  [57] evaluate_1.0.5            desc_1.4.3               
 #>  [59] BiocFileCache_3.2.0       alabaster.schemas_1.12.0 
-#>  [61] ExperimentHub_3.2.0       Biostrings_2.80.1        
+#>  [61] ExperimentHub_3.2.2       Biostrings_2.80.2        
 #>  [63] pillar_1.11.1             BiocManager_1.30.27      
-#>  [65] filelock_1.0.3            RCurl_1.98-1.19          
+#>  [65] filelock_1.0.3            RCurl_1.98-1.20          
 #>  [67] BiocVersion_3.23.1        sparseMatrixStats_1.24.0 
-#>  [69] scales_1.4.0              alabaster.base_1.12.0    
+#>  [69] scales_1.4.0              alabaster.base_1.12.1    
 #>  [71] alabaster.ranges_1.12.0   glue_1.8.1               
 #>  [73] pheatmap_1.0.13           alabaster.matrix_1.12.0  
-#>  [75] lazyeval_0.2.3            tools_4.6.1              
-#>  [77] AnnotationHub_4.2.1       BiocIO_1.22.0            
+#>  [75] lazyeval_0.2.3            tools_4.6.2              
+#>  [77] AnnotationHub_4.2.2       BiocIO_1.22.0            
 #>  [79] GenomicAlignments_1.48.0  fs_2.1.0                 
-#>  [81] XML_3.99-0.23             rhdf5_2.56.0             
-#>  [83] grid_4.6.1                HDF5Array_1.40.0         
+#>  [81] XML_3.99-0.25             rhdf5_2.56.1             
+#>  [83] grid_4.6.2                HDF5Array_1.40.0         
 #>  [85] restfulr_0.0.17           cli_3.6.6                
-#>  [87] rappdirs_0.3.4            textshaping_1.0.5        
-#>  [89] viridisLite_0.4.3         S4Arrays_1.12.0          
+#>  [87] rappdirs_0.3.4            textshaping_1.1.0        
+#>  [89] viridisLite_0.4.3         S4Arrays_1.12.1          
 #>  [91] gtable_0.3.6              alabaster.se_1.12.0      
-#>  [93] sass_0.4.10               digest_0.6.39            
-#>  [95] SparseArray_1.12.2        farver_2.1.2             
+#>  [93] sass_0.5.0                digest_0.6.39            
+#>  [95] SparseArray_1.12.3        farver_2.1.2             
 #>  [97] rjson_0.2.23              memoise_2.0.1            
-#>  [99] htmltools_0.5.9           pkgdown_2.2.0            
-#> [101] lifecycle_1.0.5           h5mread_1.4.0            
-#> [103] httr_1.4.8                bit64_4.8.2
+#>  [99] htmltools_0.5.9           pkgdown_2.2.1            
+#> [101] lifecycle_1.0.5           h5mread_1.4.1            
+#> [103] httr_1.4.9                bit64_4.8.6
 ```
