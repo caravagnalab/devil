@@ -12,7 +12,13 @@ Authors@R: c(
            role = c("aut", "cre"),
            comment = c(ORCID = "0000-0003-4240-3265"))
     )
-Description: devil is an R package for fast, scalable differential expression analysis of single-cell and single-nucleus RNA-sequencing data. It is designed to operate directly at the cell level while accounting for complex experimental structure. It employs a statistical framework based on generalized linear models with cluster-robust (sandwich) covariance estimators, enabling valid inference in the presence of multi-patient, multi-sample, or repeated-measurement designs. Input can be a raw count matrix, a SingleCellExperiment, or a SummarizedExperiment object. To support analyses at atlas scale, devil combines efficient variational inference with optional GPU acceleration, delivering substantial gains in runtime and memory efficiency while retaining accurate and well-calibrated statistical tests.
+Description: devil identifies differentially expressed genes in single-cell and
+    single-nucleus RNA sequencing studies. It fits cell-level generalised linear
+    models with cluster-robust covariance estimates to account for dependencies
+    in multi-patient, multi-sample and repeated-measures designs. Variational
+    inference and optional GPU acceleration support analyses at atlas scale,
+    where both the number of cells and the computational cost can be
+    substantial.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Imports:
