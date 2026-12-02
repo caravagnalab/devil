@@ -37,8 +37,9 @@ In this vignette we illustrate how to use **devil** with a **non-trivial design 
 ```{r}
 sce <- scRNAseq::RichardTCellData()
 sce
-colnames(colData(sce))
-head(as.data.frame(colData(sce))[, c("individual", "age", "stimulus", "time", "single.cell.quality")])
+metadata <- as.data.frame(colData(sce))
+names(metadata) <- make.names(names(metadata), unique = TRUE)
+head(metadata[, c("individual", "age", "stimulus", "time", "single.cell.quality")])
 ```
 
 ## Basic filtering
@@ -47,7 +48,7 @@ We keep only cells flagged as high quality and do light gene filtering for speed
 
 ```{r}
 # Keep only good-quality cells
-sce <- sce[, sce$`single cell quality` == "OK"]
+sce <- sce[, metadata$single.cell.quality %in% "OK"]
 
 # Make sure key covariates are factors
 sce$individual <- factor(sce$individual)
