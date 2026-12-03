@@ -66,13 +66,13 @@ home:
         text: '[![Help & Support](https://img.shields.io/badge/Help_%26_Support-Issues-155a76)](https://github.com/caravagnalab/devil/issues)'
       lab_status:
         title: Development status
-        text: 'Lifecycle: not declared
+        text: '[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 
 
-          [![pkgdown](https://github.com/caravagnalab/devil/actions/workflows/pkgdown.yaml/badge.svg?branch=main)](https://github.com/caravagnalab/devil/actions/workflows/pkgdown.yaml)
+          [![pkgdown](https://img.shields.io/github/actions/workflow/status/caravagnalab/devil/package-ci.yaml?branch=main&label=pkgdown)](https://github.com/caravagnalab/devil/actions/workflows/package-ci.yaml)
 
 
-          [![R CMD check](https://github.com/caravagnalab/devil/actions/workflows/R-CMD-check.yaml/badge.svg?branch=main)](https://github.com/caravagnalab/devil/actions/workflows/R-CMD-check.yaml)'
+          [![R CMD check](https://img.shields.io/github/actions/workflow/status/caravagnalab/devil/package-ci.yaml?branch=main&label=R%20CMD%20check)](https://github.com/caravagnalab/devil/actions/workflows/package-ci.yaml)'
 navbar:
   structure:
     left:
