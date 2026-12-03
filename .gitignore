@@ -28,3 +28,6 @@ inst/doc
 *.BiocCheck
 inst/doc
 ..Rcheck
+.ci-library/
+_ci-check/
+_site/

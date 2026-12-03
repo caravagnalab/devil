@@ -1,50 +1,89 @@
 template:
   bootstrap: 5
-
-url:
-  https://caravagnalab.github.io/devil/
-
+url: https://caravagnalab.github.io/devil/
 repo:
   url:
     home: https://github.com/caravagnalab/devil/
     source: https://github.com/caravagnalab/devil
     issue: https://github.com/caravagnalab/devil/issues
     user: https://github.com/caravagnalab
-
-
 authors:
   Giulio Caravagna:
     href: https://www.caravagnalab.org
-
+  sidebar:
+    roles:
+    - aut
+    - cre
+    - ctb
 reference:
 - title: Fit data
-  desc:  Functions to fit scRNA data
+  desc: Functions to fit scRNA data
   contents:
   - group_data
   - fit_devil
-
 - title: Test data
-  desc:  Functions to test for differentially expressed genes
+  desc: Functions to test for differentially expressed genes
   contents:
   - test_de
-
 - title: Plot results
-  desc:  Functions to plot differential expression analysis
+  desc: Functions to plot differential expression analysis
   contents:
   - plot_volcano
-
 articles:
-  - title: "Setup"
-    contents:
-      - quick_setup
-      - gpu_setup
+- title: Setup
+  contents:
+  - quick_setup
+  - gpu_setup
+- title: Model
+  contents:
+  - devil_model
+- title: Tutorials
+  contents:
+  - get_started
+  - continuous_covariate
+  - multiple_covariates
+destination: docs
+footer:
+  structure:
+    left:
+    - lab_credit
+    right:
+    - built_with
+  components:
+    lab_credit: Developed by [Cancer Data Science Laboratory](https://www.caravagnalab.org/).
+home:
+  sidebar:
+    structure:
+    - lab_support
+    - links
+    - license
+    - citation
+    - authors
+    - lab_status
+    components:
+      lab_support:
+        title: Help & Support
+        text: '[![Help & Support](https://img.shields.io/badge/Help_%26_Support-Issues-155a76)](https://github.com/caravagnalab/devil/issues)'
+      lab_status:
+        title: Development status
+        text: 'Lifecycle: not declared
 
-  - title: "Model"
-    contents:
-      - devil_model
 
-  - title: "Tutorials"
-    contents:
-      - get_started
-      - continuous_covariate
-      - multiple_covariates
+          [![pkgdown](https://github.com/caravagnalab/devil/actions/workflows/pkgdown.yaml/badge.svg?branch=main)](https://github.com/caravagnalab/devil/actions/workflows/pkgdown.yaml)
+
+
+          [![R CMD check](https://github.com/caravagnalab/devil/actions/workflows/R-CMD-check.yaml/badge.svg?branch=main)](https://github.com/caravagnalab/devil/actions/workflows/R-CMD-check.yaml)'
+navbar:
+  structure:
+    left:
+    - intro
+    - reference
+    - articles
+    - news
+  components:
+    intro:
+      text: Get Started
+      href: articles/get_started.html
+    news:
+      text: Changelog
+      href: news/index.html

@@ -1,3 +1,4 @@
+[![Package CI](https://github.com/caravagnalab/devil/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/devil/actions/workflows/package-ci.yaml)
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
@@ -10,7 +11,6 @@
 [![R-CMD-check](https://github.com/caravagnalab/devil/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/caravagnalab/devil/actions/workflows/R-CMD-check.yaml)
 [![BiocCheck](https://github.com/caravagnalab/devil/actions/workflows/bioc-check.yaml/badge.svg)](https://github.com/caravagnalab/devil/actions/workflows/bioc-check.yaml)
 [![test-coverage](https://github.com/caravagnalab/devil/actions/workflows/test-coverage.yaml/badge.svg)](https://github.com/caravagnalab/devil/actions/workflows/test-coverage.yaml)
-[![pkgdown](https://github.com/caravagnalab/devil/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/caravagnalab/devil/actions/workflows/pkgdown.yaml)
 <!-- badges: end -->
 
 `devil` is an R package for differential expression analysis in

@@ -4,3 +4,6 @@
 tmp_scripts
 .github
 ^LICENSE\.md$
+^\.ci-library$
+^_ci-check$
+^_site$

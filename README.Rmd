@@ -2,6 +2,8 @@
 output: github_document
 ---
 
+[![Package CI](https://github.com/caravagnalab/devil/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/devil/actions/workflows/package-ci.yaml)
+
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 <!-- Use devtools::build_readme() to update the files -->
 
@@ -20,7 +22,6 @@ knitr::opts_chunk$set(
 [![R-CMD-check](https://github.com/caravagnalab/devil/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/caravagnalab/devil/actions/workflows/R-CMD-check.yaml)
 [![BiocCheck](https://github.com/caravagnalab/devil/actions/workflows/bioc-check.yaml/badge.svg)](https://github.com/caravagnalab/devil/actions/workflows/bioc-check.yaml)
 [![test-coverage](https://github.com/caravagnalab/devil/actions/workflows/test-coverage.yaml/badge.svg)](https://github.com/caravagnalab/devil/actions/workflows/test-coverage.yaml)
-[![pkgdown](https://github.com/caravagnalab/devil/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/caravagnalab/devil/actions/workflows/pkgdown.yaml)
 <!-- badges: end -->
 
 `devil` is an R package for differential expression analysis in single-cell RNA sequencing (scRNA-seq) data. It implements the statistical model described in [Santacatterina, Tosato et al](https://doi.org/10.1038/s41467-026-74451-9). It supports both single- and multi-patient experimental designs, implementing robust statistical methods to identify differentially expressed genes while accounting for technical and biological variability.
